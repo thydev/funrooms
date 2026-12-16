@@ -1,4 +1,4 @@
-# Fun Rooms
+# NotFunRooms
 Multi-player ­game that allows user to play with hand­ gesture games after signing in. This application features a chat room, whiteboard room (allows users to draw or write on board simultaneously), 2 hand ­gesture games, and one shooting game.
 
 # Used:
